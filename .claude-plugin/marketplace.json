@@ -1,0 +1,23 @@
+{
+  "name": "hexing-ai-ip-skills",
+  "owner": {
+    "name": "hexing-ai",
+    "url": "https://github.com/hexing-ai"
+  },
+  "metadata": {
+    "description": "hexing-ai 的个人 IP 与内容创作 AI 技能合集",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ip-brief-self",
+      "description": "IP 定位顾问通过一对一访谈梳理你的经历，比较账号方向，生成含核心观众、长期栏目、示范选题和拍摄建议的七部分 Markdown 报告。",
+      "source": "./skills/ip-brief-self",
+      "category": "content",
+      "strict": false,
+      "skills": [
+        "./"
+      ]
+    }
+  ]
+}
